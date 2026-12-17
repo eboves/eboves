@@ -1,20 +1,23 @@
-# Hi there 👋, I'm Elvis Boves
+# Hi, I'm Elvis Boves
 
-I am a self-taught Front-End Developer. Graduated as a Mechanical Engineering in Technology. I Like to build minimalistic applications that makes the user experience as simple as possible.
+Mechanical engineer turned backend developer, based in Fort Lauderdale, FL. I build Python tools and APIs, and I'm currently working toward my first backend developer role.
 
-<!-- ![Elvis's GitHub stats](https://github-readme-stats.vercel.app/api?username=eboves&hide=contribs,prs) -->
+By day I design marine exhaust systems. I wrote an internal calculator that cut a 1-hour manual task to about 5 minutes for 7 engineers. Now I'm building the same kind of tools as proper APIs.
 
-## Skills & Experience
+## Tech I use
+- **Languages:** Python, SQL
+- **Backend:** FastAPI, SQLite, PostgreSQL, SQLAlchemy
+- **Tools:** Git/GitHub, pytest, Linux
 
-* 💻 HTML / CSS / JS / Python 
+## What I'm building
+- **[Hame](link)**: family home-management REST API (FastAPI, PostgreSQL, JWT auth) *(in progress)*
+- **[Run Tracker](link)**: terminal app for runs and sneakers, SQLite *(in progress)*
 
-- I’m currently learning PYTHON 
+## Currently learning
+REST API design, authentication (JWT), testing with pytest, Docker, and clean architecture patterns in Python.
 
-
-<!-- [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40' color='white'>](https://github.com/https://github.com/eboves)   -->
-
-
-
+## Connect
+[LinkedIn](https://www.linkedin.com/in/eboves/)
 
 
 
