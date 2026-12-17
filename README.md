@@ -14,7 +14,7 @@ By day I design marine exhaust systems. I wrote an internal calculator that cut 
 - **[Run Tracker](link)**: terminal app for runs and sneakers, SQLite *(in progress)*
 
 ## Currently learning
-REST API design, authentication (JWT), testing with pytest, Docker, and clean architecture patterns in Python.
+REST API design
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/eboves/)
